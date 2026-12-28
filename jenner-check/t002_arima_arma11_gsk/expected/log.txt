@@ -1,0 +1,46 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* stand-in daily close series (the repo's CSV files are not included) */
+5          data gsk;
+6            format Attributes date9.;
+7            retain Close 50;
+8            do i=0 to 99;
+9              Attributes='02JAN2020'd+i;
+10             Close = Close + sin(i/5)*0.8 + mod(i*7,5)*0.1 - 0.2;
+11             output;
+12           end;
+13           drop i;
+14         run;
+
+NOTE: The data set WORK.GSK has 100 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15
+16         title "Estimate of gsk";
+17         proc arima data = gsk
+18         	plots= all;
+19         	identify var=Close(1);
+20         	estimate p=(1) q=(1) method=ML outstat = resultsgsk;
+21         	forecast lead=30 back=10 alpha=0.05 id=Attributes interval=day;
+22         run;
+23         quit;
+NOTE: The data set WORK.RESULTSGSK has 11 observations and 3 variables.
+NOTE: PROCEDURE ARIMA used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+24         proc print data=resultsgsk; *print out SSE;
+25         run;
+
+NOTE: There were 11 observations read from the data set WORK.RESULTSGSK.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,120 @@
+                                                    Estimate of gsk                07:52 Monday, December 28, 2026     1
+
+                                                  The ARIMA Procedure
+
+
+                                               Name of Variable = Close              
+
+                                  Period(s) of Differencing                         1
+                                  Mean of Working Series                     0.022168
+                                  Standard Deviation                         0.579283
+                                  Number of Observations                           99
+                                  Observation(s) eliminated by differencing         1
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6    296.06         6    <.0001     0.884     0.855     0.757     0.607     0.552     0.305
+              12    382.33        12    <.0001     0.165    -0.012    -0.208    -0.282    -0.505    -0.595
+              18    780.62        18    <.0001    -0.691    -0.780    -0.732    -0.809    -0.751    -0.695
+              24    885.23        24    <.0001    -0.633    -0.450    -0.398    -0.236    -0.098     0.022
+
+                                             Maximum Likelihood Estimation               
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MU          0.11790   0.27363      0.43    0.6675         0
+                              MA1,1       0.21249   0.11110      1.91    0.0587         1
+                              AR1,1       0.93398   0.03985     23.44    <.0001         1
+
+                                             Constant Estimate    0.007784
+                                             Variance Estimate    0.066153
+                                             Std Error Estimate   0.257203
+                                             AIC                  16.70309
+                                             SBC                  24.48845
+                                             Number of Residuals        99
+
+                                          Correlations of Parameter Estimates  
+
+                                        Parameter        MU     MA1,1     AR1,1
+                                        MU            1.000     0.050     0.156
+                                        MA1,1         0.050     1.000     0.443
+                                        AR1,1         0.156     0.443     1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6    106.74         4    <.0001    -0.083     0.380     0.334    -0.165     0.801    -0.278
+              12    191.77        10    <.0001     0.122     0.048    -0.442     0.467    -0.549    -0.153
+              18    308.29        16    <.0001    -0.195    -0.622     0.280    -0.630    -0.203    -0.190
+              24    397.26        22    <.0001    -0.538     0.359    -0.452    -0.012     0.030    -0.276
+
+                                               Model for variable Close      
+
+                                          Estimated Mean             0.117898
+                                          Period(s) of Differencing         1
+
+                                                Autoregressive Factors    
+
+                                             Factor 1:  1 - 0.93398 B**(1)
+
+                                                Moving Average Factors    
+
+                                             Factor 1:  1 - 0.21249 B**(1)
+
+                                           Forecasts for variable Close            
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                     91   51.0778     0.2572     50.5737    51.5819
+                                     92   50.5469     0.5121     49.5433    51.5506
+                                     93   50.0589     0.8011     48.4887    51.6290
+                                     94   49.6108     1.1167     47.4221    51.7995
+                                     95   49.2001     1.4527     46.3529    52.0474
+                                     96   48.8243     1.8044     45.2877    52.3610
+                                     97   48.4811     2.1683     44.2314    52.7309
+                                     98   48.1684     2.5413     43.1875    53.1492
+                                     99   47.8840     2.9212     42.1587    53.6094
+                                    100   47.6263     3.3059     41.1468    54.1058
+                                    101   47.3933     3.6941     40.1531    54.6335
+                                    102   47.1835     4.0842     39.1786    55.1884
+                                    103   46.9953     4.4753     38.2240    55.7667
+                                    104   46.8274     4.8663     37.2896    56.3652
+                                    105   46.6783     5.2566     36.3755    56.9810
+                                    106   46.5468     5.6455     35.4819    57.6117
+                                    107   46.4318     6.0324     34.6086    58.2551
+                                    108   46.3322     6.4169     33.7553    58.9090
+                                    109   46.2469     6.7986     32.9220    59.5719
+                                    110   46.1751     7.1772     32.1081    60.2420
+                                    111   46.1157     7.5524     31.3134    60.9181
+                                    112   46.0681     7.9240     30.5374    61.5989
+                                    113   46.0314     8.2919     29.7796    62.2832
+                                    114   46.0049     8.6559     29.0397    62.9702
+                                    115   45.9880     9.0159     28.3171    63.6588
+                                    116   45.9799     9.3719     27.6114    64.3484
+                                    117   45.9802     9.7237     26.9221    65.0383
+                                    118   45.9882    10.0714     26.2486    65.7278
+                                    119   46.0035    10.4149     25.5907    66.4163
+                                    120   46.0255    10.7542     24.9476    67.1035
+
+
+                                                    Estimate of gsk                07:52 Monday, December 28, 2026     2
+
+                                          Obs    _TYPE_    _STAT_      _VALUE_
+
+                                            1      ML      AIC         16.7031
+                                            2      ML      SBC         24.4885
+                                            3      ML      LOGLIK      -5.3515
+                                            4      ML      SSE          6.3507
+                                            5      ML      NUMRESID    99.0000
+                                            6      ML      NPARMS       3.0000
+                                            7      ML      NDIFS        1.0000
+                                            8      ML      ERRORVAR     0.0662
+                                            9      ML      MU           0.1179
+                                           10      ML      CONV         0.0000
+                                           11      ML      NITER       42.0000
+

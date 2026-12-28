@@ -1,0 +1,148 @@
+                                                  Differencing of jny              07:52 Monday, December 28, 2026     1
+
+                                                  The ARIMA Procedure
+
+
+                                               Name of Variable = Close              
+
+                                  Period(s) of Differencing                         1
+                                  Mean of Working Series                     0.022168
+                                  Standard Deviation                         0.579283
+                                  Number of Observations                           99
+                                  Observation(s) eliminated by differencing         1
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6    296.06         6    <.0001     0.884     0.855     0.757     0.607     0.552     0.305
+              12    382.33        12    <.0001     0.165    -0.012    -0.208    -0.282    -0.505    -0.595
+              18    780.62        18    <.0001    -0.691    -0.780    -0.732    -0.809    -0.751    -0.695
+              24    885.23        24    <.0001    -0.633    -0.450    -0.398    -0.236    -0.098     0.022
+
+Augmented Dickey-Fuller Unit Root Tests
+
+Type         Lags         Rho  Pr < Rho     Tau  Pr < Tau       F    Pr > F
+Zero Mean       0     -9.9209    0.0261   -2.18    0.0287
+                1     -4.5947    0.1362   -1.43    0.1411
+Single Mean     0     -9.9535    0.1267   -2.18    0.2152    2.40    0.4666
+                1     -4.6059    0.4659   -1.43    0.5657    1.03    0.8101
+Trend           0     -9.8189    0.4290   -2.10    0.5411    2.36    0.7084
+                1     -4.0678    0.8783   -1.23    0.8969    1.29    0.9179
+
+
+                                                  Differencing of jny              07:52 Monday, December 28, 2026     2
+
+                                                  The ARIMA Procedure
+
+
+                                               Name of Variable = Close              
+
+                                  Period(s) of Differencing                         1
+                                  Mean of Working Series                     0.022168
+                                  Standard Deviation                         0.579283
+                                  Number of Observations                           99
+                                  Observation(s) eliminated by differencing         1
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6    296.06         6    <.0001     0.884     0.855     0.757     0.607     0.552     0.305
+              12    382.33        12    <.0001     0.165    -0.012    -0.208    -0.282    -0.505    -0.595
+              18    780.62        18    <.0001    -0.691    -0.780    -0.732    -0.809    -0.751    -0.695
+              24    885.23        24    <.0001    -0.633    -0.450    -0.398    -0.236    -0.098     0.022
+
+                                             Maximum Likelihood Estimation               
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MU          0.02217   0.05852      0.38    0.7056         0
+
+                                             Constant Estimate    0.022168
+                                             Variance Estimate    0.338992
+                                             Std Error Estimate   0.582231
+                                             AIC                  174.8488
+                                             SBC                  177.4439
+                                             Number of Residuals        99
+
+                                          Correlations of Parameter Estimates
+
+                                          Parameter        MU
+                                          MU            1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6    296.06         6    <.0001     0.884     0.855     0.757     0.607     0.552     0.305
+              12    382.33        12    <.0001     0.165    -0.012    -0.208    -0.282    -0.505    -0.595
+              18    780.62        18    <.0001    -0.691    -0.780    -0.732    -0.809    -0.751    -0.695
+              24    885.23        24    <.0001    -0.633    -0.450    -0.398    -0.236    -0.098     0.022
+
+                                               Model for variable Close      
+
+                                          Estimated Mean             0.022168
+                                          Period(s) of Differencing         1
+
+                                               Outlier Detection Summary    
+
+                                           Maximum number searched         2
+                                           Number found                    0
+                                           Significance used            0.05
+
+                                           Forecasts for variable Close            
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                     91   51.6768     0.5822     50.5356    52.8179
+                                     92   51.6989     0.8234     50.0851    53.3128
+                                     93   51.7211     1.0085     49.7446    53.6976
+                                     94   51.7433     1.1645     49.4610    54.0256
+                                     95   51.7654     1.3019     49.2137    54.3171
+                                     96   51.7876     1.4262     48.9924    54.5828
+                                     97   51.8098     1.5404     48.7906    54.8290
+                                     98   51.8319     1.6468     48.6043    55.0596
+                                     99   51.8541     1.7467     48.4307    55.2776
+                                    100   51.8763     1.8412     48.2676    55.4849
+                                    101   51.8984     1.9310     48.1137    55.6832
+                                    102   51.9206     2.0169     47.9675    55.8737
+                                    103   51.9428     2.0993     47.8283    56.0573
+                                    104   51.9649     2.1785     47.6951    56.2347
+                                    105   51.9871     2.2550     47.5675    56.4068
+                                    106   52.0093     2.3289     47.4447    56.5739
+                                    107   52.0314     2.4006     47.3264    56.7365
+                                    108   52.0536     2.4702     47.2121    56.8951
+                                    109   52.0758     2.5379     47.1016    57.0499
+                                    110   52.0979     2.6038     46.9946    57.2013
+                                    111   52.1201     2.6681     46.8907    57.3495
+                                    112   52.1423     2.7309     46.7898    57.4948
+                                    113   52.1645     2.7923     46.6917    57.6372
+                                    114   52.1866     2.8523     46.5961    57.7771
+                                    115   52.2088     2.9112     46.5030    57.9145
+                                    116   52.2310     2.9688     46.4122    58.0497
+                                    117   52.2531     3.0254     46.3235    58.1827
+                                    118   52.2753     3.0809     46.2369    58.3137
+                                    119   52.2975     3.1354     46.1522    58.4427
+                                    120   52.3196     3.1890     46.0693    58.5700
+
+
+                                                  Differencing of jny              07:52 Monday, December 28, 2026     3
+
+                                          Obs    _TYPE_    _STAT_      _VALUE_
+
+                                            1      ML      AIC         174.849
+                                            2      ML      SBC         177.444
+                                            3      ML      LOGLIK      -86.424
+                                            4      ML      SSE          33.221
+                                            5      ML      NUMRESID     99.000
+                                            6      ML      NPARMS        1.000
+                                            7      ML      NDIFS         1.000
+                                            8      ML      ERRORVAR      0.339
+                                            9      ML      MU            0.022
+                                           10      ML      CONV          0.000
+                                           11      ML      NITER         1.000
+
