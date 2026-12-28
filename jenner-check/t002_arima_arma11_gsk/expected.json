@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T07:52:24.750331Z",
+  "_captured_run_id": "r_41b74810f99b4d9aacb553de5f24dfad",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.GSK has 100 observations and 2 variables.",
+    "NOTE: The data set WORK.RESULTSGSK has 11 observations and 3 variables.",
+    "NOTE: There were 11 observations read from the data set WORK.RESULTSGSK."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_arima_arma11_gsk",
+  "source_file": "final-code.sas",
+  "source_blob_sha": "e950351b737d764b49f8ce7f13f2b37567b71c6d",
+  "source_commit": "e9b4ddbb3160b62938d8d0509bcae3219f511786",
+  "notes": "Verbatim excerpt of final-code.sas (lines 93-102); autoexec builds a 100-row stand-in daily Close series because the repo's CSV inputs are not included."
+}
